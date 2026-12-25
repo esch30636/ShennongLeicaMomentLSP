@@ -268,7 +268,7 @@ class MainActivity : Activity() {
     }
 
     private fun buildEnvCard(): View {
-        val osVer = readSystemProp("ro.mi.os.version.incremental").ifEmpty { Build.INCREMENTAL }
+        val osVer = readSystemProp("ro.mi.os.version.incremental").ifEmpty { Build.VERSION.INCREMENTAL }
         val themeCustomize = readSystemProp("ro.theme_customize").ifEmpty { "(空)" }
         val camInfo = getPkgInfo(Config.PKG_CAMERA)
         val meInfo = getPkgInfo(Config.PKG_MEDIA_EDITOR)
