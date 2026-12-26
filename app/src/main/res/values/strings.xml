@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
+<!-- Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE -->
 <resources>
     <string name="app_name">Shennong 徕卡一瞬 LSP</string>
     <string name="xposed_description">小米 14 Pro (shennong) HyperOS 4.0.2.0 / 相机 6.7.000710.0 徕卡一瞬与相册二次增强 LSPosed 解锁及诊断模块</string>

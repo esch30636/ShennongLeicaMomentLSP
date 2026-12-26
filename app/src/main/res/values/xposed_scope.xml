@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.0 -->
+<!-- Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE -->
 <resources>
     <string-array name="xposed_scope">
         <item>com.android.camera</item>

@@ -1,5 +1,7 @@
 # ShennongLeicaMomentLSP
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 面向 **小米 14 Pro (`shennong`) · HyperOS `OS4.0.2.0` · 小米相机 `6.7.000710.0`** 的「徕卡一瞬 / 传奇一瞬」LSPosed 解锁与字节码诊断模块。
 
 ## 功能架构
@@ -53,3 +55,10 @@
    adb pull <apk_path> .\MiuiCamera_6.7.000710.0.apk
    adb shell ls -la /odm/etc/camera/styletrans /odm/lib64/libmialgo_styletrans.so
    ```
+
+## 许可协议 (License)
+
+本仓库全部源码、配置与文档均采用 **[MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`，上游协议模板见 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)）。
+
+完整条款、除外主体（Excluded Party）及权利保留说明请参阅仓库根目录的 [LICENSE](./LICENSE) 文件。
+
